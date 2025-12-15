@@ -1,0 +1,37 @@
+.TH CAR 6 2025-03-26
+
+.SH NAME
+\fBcar\fP \- Humorous typo-based cat runner; drives a car over the terminal.
+
+.SH DESCRIPTION
+\fBcar\fP is intended to catch accidental typos of 'car' instead of 'cat'. It
+displays an animation of a car driving by, and then launches cat. Any
+parameters or arguments given to \fBcar\fP will be passed through to cat.
+
+The car image is derived from the look of an old VW Golf GTI, just because this was based off
+.B gti
+(https://github.com/rwos/gti).
+
+.SH ENVIRONMENT
+.TP
+.B CAT
+\fBcar\fP respects the
+.RB $ CAT
+environment variable. If CAT is set, its value will
+be used to launch cat after the animation finishes, instead of searching for
+cat in your PATH.
+.TP
+.B CAR_SPEED
+If
+.RB $ CAR_SPEED
+is set to a parsable integer, its value is used to control the speed of the
+animation.
+
+
+.SH SEE ALSO
+\fBcat\fP(1), \fBgti\fP(6), \fBsl\fP(6)
+
+.SH AUTHOR
+\fBcar\fP was adapted from \fBgti\fP by Hugh Davenport <hugh@davenport.net.nz>. The original author of \fBgti\fP was Richard Wossal <richard@r-wos.org>. This manual was originally
+written by Felix Crux <felixc@felixcrux.com> for the Debian project, but may
+be used by others under the same terms as \fBgti\fP itself.

@@ -1,20 +1,10 @@
-gti
+car
 ===
 
-Just a silly `git` launcher, basically. Inspired by `sl`.
+Just a silly `cat` launcher, basically. Adapted from [gti](https://github.com/rwos/gti), inspired by `sl`.
 
 Build and Install
 -----------------
-
-From a package system:
-* [Fedora](https://src.fedoraproject.org/rpms/gti)
-* it's in ArchLinux' AUR as [gti-git](https://aur.archlinux.org/packages/gti-git/) and as [gti](https://aur.archlinux.org/packages/gti/)
-* [Gentoo](https://packages.gentoo.org/packages/dev-vcs/gti)
-* [Nix/NixOS](https://search.nixos.org/packages?show=gti&query=gti)
-* [FreeBSD ports](http://svnweb.freebsd.org/ports/head/games/gti/)
-* [OpenBSD ports](http://openports.se/games/gti)
-* [Homebrew/MacOS X](https://formulae.brew.sh/formula/gti#default)
-* [Cygwin](https://cygwin.com/packages/summary/gti.html)
 
 From source:
 
@@ -27,19 +17,20 @@ or
 
 The default install *prefix* is `/usr/bin`.
 
-You can change the speed of the car at runtime via `GTI_SPEED`.
+You can change the speed of the car at runtime via `CAR_SPEED`.
 For example:
 
-    $ GTI_SPEED=2000 gti push # default is 1000
+    $ CAR_SPEED=2000 car file # default is 1000
 
 Usage
 -----
 
-Try typing `git` really fast, on an unfamiliar keyboard.
+Try typing `cat /etc/issue` really fast, on an unfamiliar keyboard.
 
 Author and License
 ------------------
 
+Copyright 2025 Hugh Davenport <hugh@davenport.net.nz> and contributors.
 Copyright 2012 Richard Wossal <richard@r-wos.org> and contributors.
 
 Permission to use, copy, modify, distribute, and sell this software

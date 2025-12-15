@@ -28,15 +28,15 @@ else
   endif
 endif
 
-PROG=gti$X
-MANPAGE=gti.6.gz
+PROG=car$X
+MANPAGE=car.6.gz
 
 $(PROG): *.c
 	$(CC) -o $@ $(CPPFLAGS) $(CFLAGS) $(LDFLAGS) $^
 	-$(STRIP) -s $@
 
-$(MANPAGE): gti.6
-	gzip -9 -n -c gti.6 > gti.6.gz
+$(MANPAGE): car.6
+	gzip -9 -n -c car.6 > car.6.gz
 
 $(DIRS):
 	mkdir -p "$@"
@@ -44,8 +44,8 @@ $(DIRS):
 install: $(PROG) $(MANPAGE) $(DIRS)
 	$(INSTALL) $(PROG) $(bindir)/$(PROG)
 	$(INSTALL_DATA) $(MANPAGE) $(man6dir)/$(MANPAGE)
-	$(INSTALL_DATA) completions/gti.bash $(BASHCOMPLDIR)/$(PROG)
-	$(INSTALL_DATA) completions/gti.zsh $(ZSHCOMPLDIR)/_$(PROG)
+	$(INSTALL_DATA) completions/car.bash $(BASHCOMPLDIR)/$(PROG)
+	$(INSTALL_DATA) completions/car.zsh $(ZSHCOMPLDIR)/_$(PROG)
 
 uninstall:
 	rm -f $(bindir)/$(PROG)
